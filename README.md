@@ -96,3 +96,7 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+
+## Current modules
+
+The starter includes a `UsersModule` with REST route handlers for creating, listing, reading, updating, and removing users under `/users`. These handlers currently return placeholder values from `UsersService`; they are scaffolding and do not persist data yet. The `NinjasModule` is also registered with an empty controller and service, ready for implementation.
